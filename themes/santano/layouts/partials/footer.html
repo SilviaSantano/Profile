@@ -1,0 +1,8 @@
+<footer class="wrap foot">
+  <p>© {{ now.Year }} {{ site.Title }}</p>
+  <p class="foot-links">
+    {{ range site.Data.homepage.hero.links }}
+    <a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>
+    {{ end }}
+  </p>
+</footer>

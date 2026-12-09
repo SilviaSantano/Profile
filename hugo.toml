@@ -1,0 +1,42 @@
+baseURL = 'https://santano.es'
+languageCode = 'en-us'
+title = 'Silvia Santano'
+theme = 'santano'
+enableRobotsTXT = true
+disableKinds = ["page", "section", "taxonomy", "term", "RSS", "sitemap"]
+
+[params]
+  description = "Silvia Santano: software engineer working on AI safety and governance."
+
+  # Sections shown on the home page, in order.
+  # Each name is a file in themes/santano/layouts/partials/sections/.
+  sections = ["hero", "experience", "education", "projects", "publications", "awards"]
+
+  # Set to your real Google Tag Manager ID to turn analytics on.
+  # googleTagManagerID = "GTM-XXXXXXX"
+
+  [params.logo]
+    first = "Silvia"
+    last = "Santano"
+
+[menu]
+  [[menu.header]]
+    name = "Experience"
+    url = "#experience"
+    weight = 1
+  [[menu.header]]
+    name = "Education"
+    url = "#education"
+    weight = 2
+  [[menu.header]]
+    name = "Projects"
+    url = "#projects"
+    weight = 3
+  [[menu.header]]
+    name = "Publications"
+    url = "#publications"
+    weight = 4
+  [[menu.header]]
+    name = "Awards"
+    url = "#awards"
+    weight = 5

@@ -1,0 +1,42 @@
+{{ with site.Data.homepage.education }}
+<section class="block" id="education">
+  <h2>{{ .title }}</h2>
+  <div class="cards">
+    {{ range .degrees }}
+    <article class="card">
+      <span class="when">{{ .dates }}</span>
+      <h3>{{ .degree }}</h3>
+      <p class="meta">{{ .school }}{{ with .location }} · {{ . }}{{ end }}</p>
+      {{ with .award }}<p class="badge">{{ . }}</p>{{ end }}
+      {{ with .thesis }}<p class="desc"><span class="label">Thesis:</span> {{ . }}</p>{{ end }}
+      {{ with .tags }}
+      <ul class="tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+      {{ end }}
+    </article>
+    {{ end }}
+  </div>
+
+  {{ with .languages }}
+  <h3 class="subhead">{{ .title }}</h3>
+  <ul class="langs">
+    {{ range .items }}<li><span class="item-title">{{ .name }}</span> <span class="meta">{{ .level }}</span></li>{{ end }}
+  </ul>
+  {{ end }}
+
+  {{ with .certifications }}
+  <h3 class="subhead">{{ .title }}</h3>
+  {{ range .groups }}
+  {{ if .collapsed }}
+  {{/* "collapsed: true" in the data file puts the group behind a toggle */}}
+  <details class="more-group">
+    <summary>Show more: {{ .title }} ({{ len .items }})</summary>
+    {{ partial "cert-list.html" .items }}
+  </details>
+  {{ else }}
+  <h4 class="group">{{ .title }}</h4>
+  {{ partial "cert-list.html" .items }}
+  {{ end }}
+  {{ end }}
+  {{ end }}
+</section>
+{{ end }}

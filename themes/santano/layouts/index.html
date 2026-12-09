@@ -1,0 +1,7 @@
+{{ define "main" }}
+  {{/* Sections are listed, in order, under params.sections in hugo.toml.
+       Each one is a file in layouts/partials/sections/. */}}
+  {{ range site.Params.sections }}
+    {{ partial (printf "sections/%s.html" .) $ }}
+  {{ end }}
+{{ end }}

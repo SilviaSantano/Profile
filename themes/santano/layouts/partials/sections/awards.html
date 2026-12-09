@@ -1,0 +1,22 @@
+{{ with site.Data.homepage.awards }}
+<section class="block" id="awards">
+  <h2>{{ .title }}</h2>
+  {{/* the list is folded away: visitors click to open it */}}
+  <details class="more-group">
+  <summary>Show all ({{ len .items }})</summary>
+  <ul class="rows">
+    {{ range .items }}
+    <li>
+      <span class="when">{{ .date }}</span>
+      <div>
+        {{/* "highlight: true" in the data file marks a key award (red title with a star) */}}
+        <span class="item-title{{ if .highlight }} highlight{{ end }}">{{ .title }}</span>
+        {{ with .org }}<span class="meta">{{ . }}</span>{{ end }}
+        {{ with .description }}<p class="desc">{{ . }}</p>{{ end }}
+      </div>
+    </li>
+    {{ end }}
+  </ul>
+  </details>
+</section>
+{{ end }}

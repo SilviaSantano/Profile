@@ -1,0 +1,17 @@
+{{ with site.Data.homepage.hero }}
+<section class="hero" id="top">
+  <div class="hero-text">
+    {{ with .eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+    <h1>{{ .name }}</h1>
+    {{ with .intro }}<p class="lede">{{ . }}</p>{{ end }}
+    {{ with .links }}
+    <p class="pills">
+      {{ range . }}<a class="pill" href="{{ .url }}" target="_blank" rel="noopener">{{ .name }} <span aria-hidden="true">↗</span></a>{{ end }}
+    </p>
+    {{ end }}
+  </div>
+  {{ with .image }}
+  <img class="portrait" src="{{ . | relURL }}" alt="Portrait of {{ site.Title }}" width="480" height="480">
+  {{ end }}
+</section>
+{{ end }}

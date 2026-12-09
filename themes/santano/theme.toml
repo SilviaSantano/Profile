@@ -1,0 +1,4 @@
+name = "santano"
+license = "MIT"
+description = "A small one-page profile theme: one stylesheet, no JavaScript."
+min_version = "0.120.0"

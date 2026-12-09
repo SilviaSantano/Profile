@@ -1,0 +1,29 @@
+{{ with site.Data.homepage.projects }}
+<section class="block" id="projects">
+  <h2>{{ .title }}</h2>
+  {{ range .groups }}
+  <h4 class="group">{{ .title }}</h4>
+  <div class="cards cards--wide">
+    {{ range .items }}
+    <article class="card">
+      <span class="when">{{ .date }}</span>
+      <h3>{{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}{{ .title }}{{ with .url }}</a>{{ end }}</h3>
+      {{ with .summary }}<p class="desc">{{ . }}</p>{{ end }}
+      {{ with .award }}<p class="badge">{{ . }}</p>{{ end }}
+      {{ with .abstract }}
+      <details>
+        <summary>Abstract</summary>
+        <p class="desc">{{ . }}</p>
+      </details>
+      {{ end }}
+      {{ with .links }}
+      <p class="pills pills--small">
+        {{ range . }}<a class="pill" href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ end }}
+      </p>
+      {{ end }}
+    </article>
+    {{ end }}
+  </div>
+  {{ end }}
+</section>
+{{ end }}

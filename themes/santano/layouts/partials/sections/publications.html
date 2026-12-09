@@ -1,0 +1,40 @@
+{{ with site.Data.homepage.publications }}
+<section class="block" id="publications">
+  <h2>{{ .title }}</h2>
+  <ol class="rows">
+    {{ range .items }}
+    <li>
+      <span class="when">{{ .date }}</span>
+      <div>
+        <h3>{{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}{{ .title }}{{ with .url }}</a>{{ end }}</h3>
+        <p class="meta">{{ .venue }}{{ if .peer_reviewed }} · <span class="reviewed">Peer-reviewed</span>{{ end }}</p>
+        {{ with .note }}<p class="meta">{{ . }}</p>{{ end }}
+        {{ with .award }}<p class="badge">{{ . }}</p>{{ end }}
+        {{ with .abstract }}
+        <details>
+          <summary>Abstract</summary>
+          <p class="desc">{{ . }}</p>
+        </details>
+        {{ end }}
+      </div>
+    </li>
+    {{ end }}
+  </ol>
+
+  {{/* Talks only appear when "show: true" is set under talks in the data file */}}
+  {{ with .talks }}{{ if .show }}
+  <h3 class="subhead">{{ .title }}</h3>
+  <ul class="rows">
+    {{ range .items }}
+    <li>
+      <span class="when">{{ .date }}</span>
+      <div>
+        <span class="item-title">{{ .title }}</span>
+        {{ with .description }}<p class="desc">{{ . }}</p>{{ end }}
+      </div>
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}{{ end }}
+</section>
+{{ end }}

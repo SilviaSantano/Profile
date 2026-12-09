@@ -1,0 +1,11 @@
+# macOS folder metadata
+.DS_Store
+
+# Hugo: built site, cache and lock file (all recreated by `hugo`)
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Python tool cache (from the favicon script)
+.mypy_cache/
+__pycache__/

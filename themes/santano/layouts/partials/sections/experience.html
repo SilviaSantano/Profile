@@ -1,0 +1,34 @@
+{{ with site.Data.homepage.experience }}
+<section class="block" id="experience">
+  <div class="block-head">
+    <h2>{{ .title }}</h2>
+    {{ with .more }}<a class="more" href="{{ .url }}" target="_blank" rel="noopener">{{ .name }} →</a>{{ end }}
+  </div>
+  <ol class="rows timeline">
+    {{ range .items }}
+    <li>
+      <span class="when">{{ .dates }}</span>
+      <div>
+        <h3>{{ .role }}</h3>
+        <p class="meta">{{ .org }}{{ with .location }} · {{ . }}{{ end }}</p>
+        {{/* description can be one paragraph, or a list with one line per task */}}
+        {{ with .description }}
+          {{ if reflect.IsSlice . }}
+          <ul class="tasks">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+          {{ else }}
+          <p class="desc">{{ . }}</p>
+          {{ end }}
+        {{ end }}
+        {{/* tags = technical skills (grey), soft = soft skills (red), shown on one row */}}
+        {{ if or .tags .soft }}
+        <ul class="tags">
+          {{ range .soft }}<li class="soft">{{ . }}</li>{{ end }}
+          {{ range .tags }}<li>{{ . }}</li>{{ end }}
+        </ul>
+        {{ end }}
+      </div>
+    </li>
+    {{ end }}
+  </ol>
+</section>
+{{ end }}

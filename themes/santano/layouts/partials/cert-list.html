@@ -1,0 +1,14 @@
+<ul class="rows compact">
+  {{ range . }}
+  <li>
+    <span class="when">{{ .date }}</span>
+    <div>
+      <span class="item-title">{{ .title }}</span>
+      <span class="meta">{{ .org }}{{ with .url }} · <a href="{{ . }}" target="_blank" rel="noopener">credential</a>{{ end }}</span>
+      {{/* optional extras: a short note, and the project that came out of it */}}
+      {{ with .note }}<span class="meta">{{ . }}</span>{{ end }}
+      {{ with .project }}<span class="meta">Project: <a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a></span>{{ end }}
+    </div>
+  </li>
+  {{ end }}
+</ul>

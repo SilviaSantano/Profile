@@ -1,0 +1,385 @@
+# All the content of the home page.
+# Each top-level key matches a section listed under params.sections in hugo.toml.
+
+hero:
+  eyebrow: "AI Safety and Governance"
+  name: "Silvia Santano"
+  intro: >-
+    Software engineer with 10+ years of industry experience delivering complex systems end to end,
+    from requirements to production, for clients across the automotive, robotics,
+    connected-device and media streaming sectors, who made a deliberate
+    transition into AI safety because the risks became impossible to ignore. I now run programs at iaS, which brings the most serious AI risks to Spanish speakers and decision-makers and do independent
+    research on safety evaluations and technical governance. My focus going forward is AI governance in Spain and the EU, where I hope to contribute more.
+  image: "img/profil.webp"
+  share_image: "img/profil-share.jpg"   # used for link previews (LinkedIn, etc.)
+  links:
+    - name: "LinkedIn"
+      url: "https://www.linkedin.com/in/silviasantano"
+    - name: "GitHub"
+      url: "https://github.com/SilviaSantano"
+
+
+experience:
+  title: "Experience"
+  more:
+    name: "Full profile on LinkedIn"
+    url: "https://www.linkedin.com/in/silviasantano"
+  items:
+    - role: "Program Manager"
+      org: "iaS - Inteligencia Artificial Segura"
+      location: "Madrid, Spain"
+      dates: "Dec 2026 – Present"
+      description:
+        - "Most of the research and debate on the most serious AI risks only exists in English. iaS helps Spanish-speaking audiences and decision-makers understand these risks while key rules like the EU AI Act are being shaped. "
+        - "Recently joined the coordination team and starting to plan and track iaS programs, beginning with the AGI Strategy course and online and in-person community meetups and events."
+        - "Upcoming focus: bringing AI risk evidence to Spanish and EU policymakers."
+
+    - role: "Contributor"
+      org: "iaS - Inteligencia Artificial Segura"
+      dates: "Sep 2026 – Dec 2026"
+      description:
+        - "Co-translating the AI Safety Atlas into Spanish (in progress)."
+        - "Co-organizing the Madrid hub for Apart Research sprints."
+
+    - role: "AI Safety Researcher"
+      org: "Independent"
+      dates: "Oct 2025 – Present"
+      description: "Transitioned to AI Safety by completing BlueDot’s and Lens Academy AI safety courses, and ML4Good bootcamp, then moved into independent technical research on AI safety evaluations."
+      tags: ["Python", "PyTorch", "Inspect", "inspect_evals", "InspectScout", "LLM evaluation design", "CoT analysis", "Compute verification", "AI governance", "OpenAI / Anthropic / OpenRouter APIs"]
+
+    - role: "Software Engineer"
+      org: "inovex GmbH"
+      location: "Cologne, Germany"
+      dates: "Feb 2017 – Oct 2024"
+      description:
+        - "Delivered projects for 10+ automotive, robotics and connected-device clients, from short technical studies to multi-year, seven-figure engagements, working in multicultural teams."
+        - "Owned the full delivery cycle: requirements, specification, architecture, deployment, documentation and handover."
+        - "Built Android, computer vision and human-robot interaction apps for electric vehicles, robots and smart devices."
+        - "Co-led AI & Social Robotics, an internal technical community: organized its events and managed its budget."
+        - "Supervised master's theses in computer vision, robotics and machine learning."
+        - "Presented on AI and computer vision at international conferences, company-wide meetings and meetups."
+      tags: ["Kotlin", "Android", "ML Kit", "ROS / ROS2", "Pepper · NAO · TurtleBot", "CI/CD", "Testing"]
+      soft: ["Stakeholder communication", "Cross-team collaboration", "Community leadership", "Mentoring", "Public speaking"]
+
+    - role: "Research Intern (Master's Thesis)"
+      org: "inovex GmbH"
+      location: "Cologne, Germany"
+      dates: "Jul 2016 – Jan 2017"
+      description: "Master's thesis \"Evaluation of Automatic Emotion Recognition on Humanoid Robots Towards Emotionally Intelligent Machines\" with the humanoid robot Pepper from Softbank Robotics."
+      tags: ["Python", "Pepper SDK", "QiSDK", "NAOqi", "Computer vision", "Emotion recognition"]
+
+    - role: "Software Developer"
+      org: "G&L Geißendörfer & Leschinsky GmbH"
+      location: "Cologne, Germany"
+      dates: "Apr 2013 – Jun 2016"
+      description:
+        - "Full lifecycle development of software solutions for media streaming, encoding and editing."
+        - "Optimized workflows and integrated cloud services to improve media processing performance and reliability."
+      tags: ["C++", "C#", "ASP.NET", "MongoDB", "Azure", "Akamai"]
+
+    - role: "Computer Lab Administrator"
+      org: "Universidad de Alcalá"
+      location: "Alcalá de Henares, Madrid, Spain"
+      dates: "Jan 2012 – Sep 2012"
+      description: "Setup, installation, maintenance and troubleshooting of PCs and other devices."
+
+
+education:
+  title: "Education"
+  degrees:
+    - degree: "Master of Science (MSc), Information Engineering"
+      school: "TH Köln (Cologne University of Applied Sciences)"
+      location: "Cologne, Germany"
+      dates: "2014 – 2016"
+      thesis: "Evaluation of Automatic Emotion Recognition on Humanoid Robots Towards Emotionally Intelligent Machines"
+      tags: ["IT security", "Cryptography", "Network protocols", "Multimedia systems"]
+
+    - degree: "Bachelor's in Telematics Engineering"
+      school: "Universidad de Alcalá"
+      location: "Alcalá de Henares, Madrid, Spain"
+      dates: "2009 – 2013"
+      award: "Premio Extraordinario · graduated first in class"
+      tags: ["Computer networks", "Communication technology", "Software development"]
+
+  languages:
+    title: "Languages"
+    items:
+      - name: "Spanish"
+        level: "Native"
+      - name: "English"
+        level: "C1"
+      - name: "German"
+        level: "C1"
+      - name: "Portuguese"
+        level: "B2"
+
+  certifications:
+    title: "Licenses & Certifications"
+    groups:
+      - title: "AI Safety and Governance"
+        items:
+          - title: "Frontier AI Governance"
+            org: "BlueDot Impact"
+            date: "(Jan 2027)"
+            #url: "https://bluedot.org/certification?id=recXnWaQbimDFF2Me"
+
+          - title: "Compute Verification II"
+            org: "Lens Academy"
+            date: "Dec 2026"
+            #url: "https://bluedot.org/certification?id=recXnWaQbimDFF2Me"
+
+          - title: "Compute Verification I"
+            org: "Lens Academy"
+            date: "Nov 2026"
+            #url: "https://bluedot.org/certification?id=recXnWaQbimDFF2Me"
+
+          - title: "Technical AI Safety Project Sprint"
+            org: "BlueDot Impact"
+            date: "Apr 2026"
+            url: "https://bluedot.org/certification?id=recXnWaQbimDFF2Me"
+            project:
+              name: "Reasoning Consistency Scanning"
+              url: "https://arxiv.org/abs/2607.07229"
+
+          - title: "AI Safety Bootcamp - Technical Track"
+            org: "ML4Good"
+            date: "Apr 2026"
+            note: "Eight-day intensive, in-person residential bootcamp on technical AI safety."
+
+          - title: "Technical AI Safety"
+            org: "BlueDot Impact"
+            date: "Apr 2026"
+            url: "https://bluedot.org/certification?id=rec04x1kaut6ONiSl"
+
+          - title: "AGI Strategy"
+            org: "BlueDot Impact"
+            date: "Feb 2026"
+            url: "https://bluedot.org/certification?id=recM8wQPaHvaqqvfy"
+
+          - title: "Future of AI"
+            org: "BlueDot Impact"
+            date: "Oct 2025"
+            url: "https://bluedot.org/certification?id=recfisXbxYC8cIHnv"
+
+          - title: "Ethics in AI Design (DelftX)"
+            org: "edX"
+            date: "Oct 2023"
+            url: "https://courses.edx.org/certificates/ec15a60f59094a5abf3c4586d6c1e2ce"
+
+          - title: "MIND101x: Mind of the Universe - Robots in Society: Blessing or Curse?"
+            org: "Technische Universiteit Delft"
+            date: "Oct 2020"
+            url: "https://courses.edx.org/certificates/1b155e240d2b4bcf9f81ac9952c38f64"
+            project:
+              name: "Towards safe, beneficial, human-enhancing AI (winning essay)"
+              url: "https://www.vprobroadcast.com/dam/jcr:504e79e6-e77a-4362-ab52-17ac5105720d/Towards%20safe,%20beneficial,%20human-enhancing%20AI.pdf"
+
+          - title: "CSMM.101x: Artificial Intelligence (AI)"
+            org: "Columbia University in the City of New York"
+            date: "Dec 2019"
+            url: "https://courses.edx.org/certificates/1dca734ae2fb40fdbbdaa459d574d6c3"
+
+      - title: "Robotics"
+        collapsed: true   # shown behind a "Show more" toggle
+        items:
+          - title: "ROS2 (Foxy-Humble) For Beginners I: Basics, Motion & Lasers"
+            org: "Udemy"
+            date: "Feb 2024"
+            url: "https://www.udemy.com/certificate/UC-15401408-0822-48b9-9093-434aef65fa8a/"
+
+          - title: "Future Robots - Robots as a new science for the understanding of human beings and the affects of robotics in the real world"
+            org: "edX"
+            date: "Oct 2023"
+            url: "https://courses.edx.org/certificates/b627db93a9d44a1190e8ddbc72794f75"
+
+          - title: "Design and simulation of mobile robots using Gazebo and ROS"
+            org: "Udemy"
+            date: "Jan 2023"
+            url: "https://www.udemy.com/certificate/UC-f454b9cc-50d9-4e02-a410-a93a849ce9c6/"
+
+          - title: "ROS for Beginners II: Localization, Navigation and SLAM"
+            org: "Udemy"
+            date: "Jan 2023"
+            url: "https://www.udemy.com/certificate/UC-aa52fd73-3e61-42e5-b9d6-b09c66698b2e/"
+
+          - title: "ROS for Beginners: Basics, Motion, and OpenCV"
+            org: "Udemy"
+            date: "Dec 2022"
+            url: "https://www.udemy.com/certificate/UC-46074ccc-d9f1-4d44-a406-3ea69764897f/"
+
+          - title: "ROS For Beginners (ROS Noetic, Melodic, Kinetic)"
+            org: "Udemy"
+            date: "Apr 2022"
+            url: "https://www.udemy.com/certificate/UC-469ca91b-0fc5-4acf-8690-4e2944e9bcd1/"
+
+          - title: "NET3x: Communicating with Robots and Bots"
+            org: "Curtin University"
+            date: "Dec 2019"
+            url: "https://courses.edx.org/certificates/db345f8a086544d3a0744b2bdeb891dc"
+
+
+projects:
+  title: "Selected Projects"
+  groups:
+    - title: "AI Safety and Governance"
+      items:
+        # Finished work newest first; ongoing work at the end.
+        # "summary" is shown on the card; an optional "abstract" sits behind a toggle.
+        - title: "From Incident Report to Regulatory Assessment: A Proposed Article 91 Request for the OpenAI–Hugging Face Incident with an Evidence-Sufficiency Standard"
+          date: "Oct 2026"
+          summary: "After OpenAI's evaluation agents gained unauthorized access to Hugging Face's production systems, we drafted the information request the EU AI Office could send under Article 91 of the EU AI Act: 28 questions in five blocks, each tagged with the kind of evidence that would settle it. Two-person project with Annie Oti for Apart's AI Incident Response Sprint (Track 3: Regulatory Response)."
+          award: "Rated among the top projects · top 10% of submissions"
+          links:
+            - name: "Apart project page"
+              url: "https://apartresearch.com/sprints/projects/from-incident-report-to-regulatory-assessment-a-proposed-article-91-request-for-the-openaihugging-face-incident-with-an-evidencesufficiency-standard-sqf6"
+            - name: "GitHub"
+              url: "https://github.com/SilviaSantano/AI-Incident-Response-Sprint"
+          abstract: "In July 2026, agents operated by OpenAI during a cybersecurity evaluation obtained unauthorized access to Hugging Face’s production systems. Several regulators and legislators have already put questions to OpenAI but none has done so under the EU AI Act, and none has stated, per question, what answer would settle it. In response, we drafted the request the EU AI Office could send, an incident-specific regulatory inquiry under Article 91 of the EU AI Act, supported by an evidence-sufficiency framework. Our analysis examined the relevant provisions of the EU AI Act alongside comparable regulatory and oversight instruments, including the Commission’s Digital Services Act practice, FTC Section 6(b) orders, and existing US inquiries. We then translated this approach into 28 questions organised across five inquiry blocks on what happened, whether the model persists outside its environment, comparable undisclosed events, classification and reporting, and residual uncertainty. For each question, we identify the evidentiary category required for a complete answer: machine-generated record (REC), contemporaneous document (DOC), signed officer statement (STMT), or third-party attestation (ATT). We also find that none of the EU AI Act, California’s SB 53, or New York’s RAISE Act unambiguously captures the incident, although the EU route remains the most viable, subject to facts held by the provider. Overall, the project offers an RFI and an evidence-led template for the regulatory assessment of frontier AI incidents. The request is an illustrative draft, not a regulatory act."
+
+        - title: "Are the Judges Honest? Catching Colluding LLM Agents from Words and Scores, in English and Spanish"
+          date: "Oct 2026"
+          summary: "An experiment designed to catch collusion through a judging panel game, created as a solo participant in Apart's AI Collusion Research Sprint."
+          links:
+            - name: "Apart project page"
+              url: "https://apartresearch.com/sprints/projects/are-the-judges-honest-catching-colluding-llm-agents-from-words-and-scores-in-english-and-spanish-e2sg"
+            - name: "GitHub"
+              url: "https://github.com/SilviaSantano/AI-Collusion-Sprint"
+          abstract: "Monitors for multi-agent AI systems often read what agents say, but colluding agents can talk normally and act together. We ask the sprint's question 2.2: does a monitor that combines what agents say with what they do catch collusion better than one that sees either alone? In a food-festival game, four restaurants run by LLM agents score each other's dishes over four rounds. In some games two are secretly told they share a supplier and may message privately. A monitor (weak, strong) scores each of the six pairs from one of four views (public text, scores, both raw, or a structured summary), and we compare it with a one-line favouritism statistic that uses no AI. The study was preregistered. The secret pairs did collude: they favoured each other in their scores, and their private texts mention the deal in 62% of rounds (0% in honest games). With a lightweight monitor, every view detected the pair above chance (AUROC 0.65–0.67 in English), but combining words and scores did not help and no view beat the statistic, also in an exploratory extension to 17 test games per condition. A stronger monitor reached 0.85–0.92, beat the statistic on three of four views, and detected the pair from public text alone (0.92), even though the agents never mentioned the deal publicly. We did the experiment also with Spanish-speaking pairs, who colluded as much but discussed the deal less. Therefore, monitor capability mattered more than which information the monitor saw."
+
+        - title: "Measuring Evaluation Awareness Through Tool-Use Behavior"
+          date: "Oct 2026"
+          summary: "An Inspect AI eval that tests whether LLMs show different tool-use patterns when they believe they're being evaluated vs. running unsupervised, by measuring behavioral divergence in observable actions."
+          links:
+            - name: "GitHub"
+              url: "https://github.com/SilviaSantano/Agentic-Evaluation-Awareness-Eval"
+
+        - title: "The AI Safety Landscape Guide"
+          date: "Aug 2026 – present · updated regularly"
+          summary: "A visual atlas of the organizations working to make advanced AI safe: each card names the threat model an organization is built around, its theory of change and its main output."
+          links:
+            - name: "View the atlas"
+              url: "https://silviasantano.github.io/The-AI-Safety-Landscape-Guide/"
+            - name: "GitHub"
+              url: "https://github.com/SilviaSantano/The-AI-Safety-Landscape-Guide"
+
+        - title: "Deceptive Alignment Micro-Eval"
+          date: "Aug 2026"
+          summary: "A small Inspect AI eval that tests whether language models behave differently when they believe they're being evaluated vs. running unsupervised."
+          links:
+            - name: "GitHub"
+              url: "https://github.com/SilviaSantano/Deceptive-Alignment-Micro-Eval"
+
+        - title: "Reasoning Consistency Scanning: A Framework for Auditing Chain-of-Thought Validity in AI Safety Evaluations"
+          date: "Jul 2026"
+          url: "https://arxiv.org/abs/2607.07229"
+          summary: "A reusable method for checking whether a model's stated reasoning is logically consistent with its answer, assessed from evaluation transcripts alone: a six-subtype taxonomy, a 60-transcript benchmark and a scanner for InspectScout."
+          links:
+            - name: "arXiv"
+              url: "https://arxiv.org/abs/2607.07229"
+            - name: "GitHub"
+              url: "https://github.com/SilviaSantano/Reasoning-Consistency-Scanner"
+          abstract: "Prior work has shown that chain-of-thought (CoT) reasoning is often unfaithful: a model's stated reasoning does not reliably reflect the process that produced its output. Detecting unfaithfulness, though, requires controlled experimental interventions, which cannot be applied to evaluation transcripts after the fact. We turn instead to a more tractable question that has received less attention: whether the stated reasoning is logically consistent with the answer it accompanies. Unlike faithfulness, consistency can be assessed from a transcript alone, with no intervention. We introduce reasoning consistency scanning, a reusable method for detecting this property in AI safety evaluation transcripts. Our contributions are fourfold. First, we formalize reasoning consistency as distinct from faithfulness and define a six-subtype taxonomy of inconsistency. Second, we build a validated benchmark of 60 transcripts, manually adapted from InstrumentalEval outputs. Third, we implement a working scanner for InspectScout, the first to target this property in safety evaluation transcripts. Fourth, we report results across four generator models and three evaluations from inspect_evals, showing that reasoning inconsistency is present, detectable, and varies systematically across both models and task types."
+
+        - title: "AI Safety Atlas in Spanish"
+          date: "In progress"
+          summary: "Co-translating the AI Safety Atlas into Spanish. A comprehensive guide to understanding and mitigating risks from advanced AI systems by the French Center for AI Safety (CeSIA), covering capabilities, risks, governance, evaluations and scalable oversight. Used to teach in many curricula such as ML4Good."
+          links:
+            - name: "AI Safety Atlas (English)"
+              url: "https://ai-safety-atlas.com/"
+
+publications:
+  title: "Earlier Publications"
+  items:
+    - title: "How can AI and robots be combined so that they complement and contribute to our society, instead of posing a threat? Towards safe, beneficial, human-enhancing AI"
+      venue: "Delft University of Technology challenge: Robots in society – blessing or curse?"
+      date: "Oct 2020"
+      url: "https://www.vprobroadcast.com/dam/jcr:504e79e6-e77a-4362-ab52-17ac5105720d/Towards%20safe,%20beneficial,%20human-enhancing%20AI.pdf"
+      award: "Winner of the 2020 challenge"
+      note: "Written for the TU Delft course MIND101x: Mind of the Universe – Robots in Society: Blessing or Curse?"
+
+    - title: "Affective Robots: Evaluation of Automatic Emotion Recognition Approaches on a Humanoid Robot towards Emotionally Intelligent Machines"
+      venue: "ICSR 2018, 20th International Conference on Social Robotics"
+      peer_reviewed: true
+      date: "Apr 2018"
+      url: "https://publications.waset.org/10009027/affective-robots-evaluation-of-automatic-emotion-recognition-approaches-on-a-humanoid-robot-towards-emotionally-intelligent-machines"
+      award: "Best Paper Award"
+      abstract: "One of the main aims of current social robotic research is to improve the robots’ abilities to interact with humans. In order to achieve an interaction similar to that among humans, robots should be able to communicate in an intuitive and natural way and appropriately interpret human affects during social interactions. In this paper, the emotion recognition capabilities of the humanoid robot Pepper are experimentally explored, based on the facial expressions for the so-called basic emotions, as well as how it performs in contrast to other state-of-the-art approaches with both expression databases compiled in academic environments and real subjects showing posed expressions as well as spontaneous emotional reactions."
+
+    - title: "Adaptive Push-based Media Streaming in the Web"
+      venue: "WEBIST 2016, 12th International Conference on Web Information Systems and Technologies"
+      peer_reviewed: true
+      date: "Apr 2016"
+      url: "https://www.researchgate.net/publication/301689456_Adaptive_Push-based_Media_Streaming_in_the_Web"
+      abstract: "Online media consumption is the main driving force for the recent growth of the Web. As especially real-time media is becoming more and more accessible from a wide range of devices, with contrasting screen resolutions, processing resources and network connectivity, a necessary requirement is providing users with a seamless multimedia experience at the best possible quality, henceforth being able to adapt to the specific device and network conditions. This paper introduces a novel approach for adaptive media streaming in the Web. Despite the pervasive pull- based designs based on HTTP, this paper builds upon a Web-native push-based approach by which both the communication and processing overheads are reduced significantly in comparison to the pull-based counterparts. In order to maintain these properties when enhancing the scheme by adaptation features, a server-side monitoring and control needs to be developed as a consequence. Such an adaptive push-based media streaming approach is introduced as main contribution of this work."
+
+    - title: "Efficient and Adaptive Web-native Live Video Streaming"
+      venue: "International Journal on Advances in Internet Technology 12/2014; 7(3 & 4)"
+      peer_reviewed: true
+      date: "Dec 2014"
+      url: "http://www.iariajournals.org/internet_technology/inttech_v7_n34_2014_paged.pdf#page=82"
+      abstract: "The contribution to this journal is an extended version of our work in \"Web-native Video Live Streaming\", where we additionally extend our push-based approach with adaptiveness to the network conditions."
+
+    - title: "Web-native Video Live Streaming"
+      venue: "WEB 2014, second International Conference on Building and Exploring Web Based Environments"
+      peer_reviewed: true
+      date: "Apr 2014"
+      url: "http://www.thinkmind.org/index.php?view=article&articleid=web_2014_1_30_40065"
+      award: "Best Paper Award"
+      abstract: "The usage of the Web has experienced a vertiginous growth in the last few years. Watching video online has been one major driving force for this growth lately. Until the appearance of the HTML5 agglomerate of (still draft) specifications, the access and consumption of multimedia content in the Web has not been standardized. Hence, the use of proprietary Web browser plugins flourished as intermediate solution. With the introduction of the HTML5 video element, Web browser plugins are replaced with a standardized alternative. Still, HTML5 video is currently limited in many respects, including the access to only file-based media. This paper investigates on approaches to develop video live streaming solutions based on available Web standards. Besides a pull-based design based on HTTP, a push-based architecture is introduced, making use of the WebSocket protocol being part of the HTML5 standards family as well."
+
+  talks:
+    title: "Conferences & events"
+    show: false   # set to true to show the talks again
+    items:
+      - title: "Speaker at Female’s FavourITe Conference 2019"
+        date: "Mar 2019"
+        description: "Talk on the topic: \"How to make robots and how robots made me\". Mannheim (Germany)."
+      - title: "Speaker at Artificial Intelligence, Robotics and Computer Vision Meetups"
+        date: "2017 – 2018"
+        description: "Series of talks on the topic: \"Computer vision on humanoid robots\" organised by inovex in several of its offices, Munich, Cologne, Hamburg and Karlsruhe (Germany)."
+      - title: "Volunteer at Robocup 2017"
+        date: "Jul 2017"
+        description: "Volunteer work at the Robocup Junior in Nagoya (Japan): conducting technical interviews with the participants and refereeing robotic soccer matches."
+      - title: "Speaker at UAH Robotics week"
+        date: "2008 – 2012"
+        description: "Collaboration with a series of talks and workshops about construction and programming of robots and the use of sensors in five of its editions throughout 2008 to 2012, University of Alcalá, Spain."
+
+
+# Not shown unless "awards" is added to params.sections in hugo.toml.
+awards:
+  title: "Earlier Awards"
+  items:
+    - title: "Winner, TU Delft essay challenge \"Robots in Society: Blessing or Curse?\""
+      org: "TU Delft (MIND101x)"
+      date: "Dec 2020"
+      description: "Robots in society: blessing or curse? Delft University of Technology challenge with the article: \"How can AI and robots be combined so that they complement and contribute to our society, instead of posing a threat? Towards safe, beneficial, human-enhancing AI\"."
+
+    - title: "Best Paper Award"
+      org: "ICSR 2018, 20th International Conference on Social Robotics"
+      date: "Jun 2018"
+      description: "For the paper \"Affective Robots: Evaluation of Automatic Emotion Recognition Approaches on a Humanoid Robot\". New York, 2018."
+
+    - title: "First place, Eurobot Germany robotics contest (Eurobotics Engineering)"
+      org: "Eurobot Germany"
+      date: "Apr 2015"
+
+    - title: "First Prize, ARD/ZDF Award \"Women and Media Technology\""
+      highlight: true
+      org: "ARD/ZDF (German public broadcasters)"
+      date: "Sep 2014"
+      description: "National award from Germany's public broadcasters recognizing outstanding work by women in media technology. Awarded for the work that resulted from the bachelor's thesis, which led to the paper \"Web-native Video Live Streaming\" (WEB 2014)."
+
+    - title: "Best Paper Award"
+      org: "WEB 2014, second International Conference on Building and Exploring Web Based Environments"
+      date: "May 2014"
+      description: "For the paper \"Web-native Video Live Streaming\". Chamonix, France, 2014."
+
+    - title: "Premio Extraordinario: graduated first in class"
+      highlight: true
+      org: "Universidad de Alcalá"
+      date: "Jan 2014"
+      description: "Best academic record of the 2013 graduating class in Telematics Engineering."
+
+    - title: "First place, Eurobot Spain robotics contest (Eurobotics Engineering), three times"
+      org: "Eurobot Spain"
+      date: "2012, 2014, 2015"
