@@ -228,7 +228,7 @@ projects:
         - title: "From Incident Report to Regulatory Assessment: A Proposed Article 91 Request for the OpenAI–Hugging Face Incident with an Evidence-Sufficiency Standard"
           date: "Oct 2026"
           summary: "After OpenAI's evaluation agents gained unauthorized access to Hugging Face's production systems, we drafted the information request the EU AI Office could send under Article 91 of the EU AI Act: 28 questions in five blocks, each tagged with the kind of evidence that would settle it. Two-person project with Annie Oti for Apart's AI Incident Response Sprint (Track 3: Regulatory Response)."
-          award: "Rated among the top projects · top 10% of submissions"
+          award: "Rated among Top 10% of submissions (From 971 sign-ups, 230 Projects)"
           links:
             - name: "Apart project page"
               url: "https://apartresearch.com/sprints/projects/from-incident-report-to-regulatory-assessment-a-proposed-article-91-request-for-the-openaihugging-face-incident-with-an-evidencesufficiency-standard-sqf6"
