@@ -126,12 +126,12 @@ education:
           - title: "Compute Verification II"
             org: "Lens Academy"
             date: "Dec 2026"
-            #url: "https://bluedot.org/certification?id=recXnWaQbimDFF2Me"
+            url: "https://lensacademy.org/certificate/q5fqN2egcZJYE8uAmrTo1g"
 
           - title: "Compute Verification I"
             org: "Lens Academy"
             date: "Nov 2026"
-            #url: "https://bluedot.org/certification?id=recXnWaQbimDFF2Me"
+            url: "https://lensacademy.org/certificate/q5fqN2egcZJYE8uAmrTo1g"
 
           - title: "Technical AI Safety Project Sprint"
             org: "BlueDot Impact"
@@ -140,11 +140,12 @@ education:
             project:
               name: "Reasoning Consistency Scanning"
               url: "https://arxiv.org/abs/2607.07229"
+            note: "5-week mentored solo project. Supported by a BlueDot Rapid Grant."
 
           - title: "AI Safety Bootcamp - Technical Track"
             org: "ML4Good"
             date: "Apr 2026"
-            note: "Eight-day intensive, in-person residential bootcamp on technical AI safety."
+            note: "Eight-day intensive, in-person residential bootcamp on technical AI safety in France."
 
           - title: "Technical AI Safety"
             org: "BlueDot Impact"
